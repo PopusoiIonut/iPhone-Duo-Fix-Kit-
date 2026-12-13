@@ -19,7 +19,7 @@ Add `DuoKit` in Xcode (**File → Add Package Dependencies…**) or in `Package.
 
 ```swift
 dependencies: [
-    .package(url: "https://github.com/PopusoiIonut/DuoKit.git", from: "1.0.0")
+    .package(url: "https://github.com/PopusoiIonut/iPhone-Duo-Fix-Kit-.git", from: "1.0.0")
 ]
 ```
 
